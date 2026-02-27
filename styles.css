@@ -1,0 +1,591 @@
+*{box-sizing: border-box;}
+html{
+    height: fit-content !important;
+}
+
+:root { 
+  --bg-color:  #112d4e;
+  --text-color: black;
+  --primary-accent: #007bff;
+                         --div-bg: #007bff33;
+
+}
+
+
+[data-style="bright"] { 
+--bg-color: white;
+--text-color: #112d4e;
+--primary-accent: #339eff;
+                          --div-bg: rgba(0, 0, 0, 0.1);
+}
+
+
+body{ 
+
+    background-color: var(--bg-color);
+  color: var(--text-color);
+    margin: 0;
+    border: 0;
+    font-family: "Helvetica", sans-serif;  /
+    /* background-image: url('./assets/pradosuv.jpg'); */
+ 
+
+     height: fit-content !important;
+
+}
+
+
+a{
+    color: #04b956; /* *CHANGES THE COLOR OF ANY TEXT MAERKEDUP WITH AN <a> TAG */
+}
+
+
+
+/* TOP HEADER PROFILE IMAGE */
+.profile-small{
+    height: 10rem;
+    /*border: .5rem solid hsla(52, 100%, 50%, 0.1);*/
+    border-radius: 30%;
+}
+
+
+
+
+.header{
+    border-radius: 0.625rem;
+
+    
+    padding: 0.188rem;
+    text-align: center;
+    background: #5198e9; /* *SEE WAT I DID WITH THE COLOR, I FRST CHANGED TO HSL B4 IT */
+    margin:0.75rem;
+    font-size: 1.25rem; /* *the font-size:1.25rem; declaration increases the size of both the title and subtitl */
+    font-weight: 100;
+    border-top: 2px solid #112d4e;
+    border-bottom: 8px solid #112d4e;
+
+
+
+    background-color: var(--div-bg)!important;
+}
+
+
+.header h1{ 
+   
+    height: auto;
+
+  font-weight: 800;
+}
+
+
+
+.grow h2{
+  
+    width:fit-content; 
+}
+
+
+
+
+
+
+
+@media screen and (min-width: 48rem) and (max-width: 64rem) {
+  .grow {
+    height:fit-content!important;   
+  }
+}
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 37.5rem){
+    .grow {
+        flex-grow: 1;
+        height: fit-content!important;
+        
+    }
+
+    
+
+
+    .large-profile{ 
+        display: none;
+    }
+    .hideit{
+        border: 0.25rem solid #112d4e;
+  background: url('./assets/engineanthony.jpg');
+    background-size: cover;               
+    background-position: center;      
+    }
+    button{
+    margin-top 1.875rem!important;
+    width: 2.188rem!important;
+    height:1.875rem!important;
+    border-radius: 50%!important;
+    border: 0.125rem solid hsl(202, 83%, 55%)!important;
+}
+
+}
+/* Create two equal columns that float next to
+each other 
+
+Now,
+This ruleset defines a class named “column-2” with sizing
+specifications that allows for two columns to be displayed side by side on the
+page. This class is named column-2 to differentiate it from columns with
+other sizes that you will create classes for later on in the tutorial.
+Some of the values and properties in this ruleset have not yet been
+covered in this tutorial series:
+The float:left; declaration instructs the element to float to the
+left side of the container it’s inside (in this case the viewport itself)
+while allowing surrounding content to flow around its right side. You
+can also set the float property value to right or none, though
+this tutorial uses the left value to recreate the demonstration
+website.
+The width: 45%; declaration sets the element’s width to 45% of
+the width of its container, which in this case is the viewport itself.
+Setting sizes (such as width) in percentages instead of pixels can be
+useful when you want the element to resize according to the size of the
+container in which it’s situated. Note, however, that dynamic sizing
+can be a tricky process—there are multiple methods for creating
+responsive elements */
+
+.menubuttonz{
+
+     position: fixed;
+    right: 0.5rem;
+    top: 1.875rem;
+   
+    width:fit-content;
+    height: fit-content;
+    display:flex;
+    flex-direction: column;
+
+    
+}
+
+
+button{
+    margin-top: 0.625rem;
+    width: 3.75rem;
+    height:3.75rem;
+    border-radius: 50%;
+    border: 0.25rem solid #112d4e;
+}
+
+button:hover{
+    
+ padding:0.875rem;
+ border-radius: 0.625rem;
+}
+
+
+
+.ai{ background: url('./assets/lights.gif');
+    background-size: contain;               
+    background-position: center; }
+.buttona{ background: url('./assets/home.jpg');
+    background-size: contain;               
+    background-position: center; }
+.buttoni{ background: url('./assets/abtme.png');
+    background-size: contain;               
+    background-position: center; }
+.buttonb{ background: url('./assets/contact.png');
+    background-size: contain;               
+    background-position: center; }
+
+
+
+
+
+.column-2 { 
+ background-color: var(--div-bg)!important;
+
+
+
+
+    
+    border: 2px solid #053061;
+    border-radius: 0.625rem;
+
+ width: 45%;
+ height 29.6875rem;
+ margin: 1.875rem;
+ margin-right:1.875rem;
+ margin-bottom: 4.375rem;
+ background-color: hsla(202, 83%, 55%, 0.5);
+ line-height:2;
+ 
+
+
+ flex-grow: 1;
+ flex-basis: auto;
+
+
+}
+
+
+.grow p{
+    width: 90%;
+    
+margin: auto;
+    text-align: center;
+    
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+
+/* *for the engineanthony image as a background seff  */
+.large-profile{
+    border: 2px solid #053061;
+
+    background-image:  linear-gradient(
+      to top, 
+      rgba(17, 45, 78, 0),
+      rgba(17, 45, 78, 1)
+    ),
+    url('./assets/engineanthony.jpg');
+    background-size: cover;/* * the background-size: cover declaration fits the image to cover the space of the container inwhich it is situated, the background-position:center declaration centers the image inside the container */
+    background-position: center;
+    margin-left: 4.063rem !important;
+
+
+    background-color: var(--div-bg)!important;
+    
+}
+
+/* section 3 */
+.section-heading {
+ text-align:center;
+ color:#102C4E;
+ margin-top: 9.375rem;
+ margin-bottom:4.375rem; 
+ font-size: 2.1875rem; 
+
+}
+
+/* Sizing for Project Containers */
+.column-4{
+    border: 2px solid #053061!important;
+    width: 25rem!important; /* * setting sizes such as width in percentages instead of pixels can be useful when you want the element to resize according to the size of the container.*/
+    padding: .625rem;
+    margin: 0.625rem;
+    height: 21.875rem;
+    border-radius: 3%;
+
+
+
+
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: auto;
+
+
+    background-color: var(--div-bg)!important;
+}
+
+
+
+.project-1{background-image:  linear-gradient(
+      to top, 
+      rgba(17, 45, 78, 0),
+      rgba(17, 45, 78, 0.9)
+    ), 
+    url('./assets/Jamesbegindeyseefunds\ \(1\).jpg');
+    background-size: cover;
+    border-bottom: 2px solid #ffffff33;
+   border-left: 2px solid #ffffff33;
+    
+     
+ }
+.project-2{
+    background-color: hsla(202, 83%, 55%, 0.5);
+    
+}
+.project-3{
+    background-color: hsla(202, 83%, 55%, 0.5);
+    
+}
+
+}
+.project-5{background-color: hsla(202, 83%, 55%, 0.5);
+     
+}
+.project-6{
+    background-color: hsla(202, 83%, 55%, 0.5);
+    
+}
+.project-7{
+    background-color: hsla(202, 83%, 55%, 0.5);
+    
+}
+.project-8{
+   background-image:  linear-gradient(
+      to top, 
+      rgba(17, 45, 78, 0),
+      rgba(17, 45, 78, 0.9)
+    ), 
+    url('./assets/Jamesbegindeyseefunds\ \(2\).jpg');
+   background-size: cover; 
+   border-bottom: 2px solid #ffffff33;
+   border-left: 2px solid #ffffff33;
+    
+}
+
+.project-9{
+    background: url('./assets/1.png');
+    background-size:cover;
+   height: 43.75rem;
+     width: 43.75rem;
+    margin: 0.625rem;
+     border-radius: 5%;
+
+
+     
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: auto;
+     
+    
+    
+
+}
+
+
+
+.project-text{
+    text-align:center;
+ font-size:3.125rem;
+}
+
+/* *Hover classes for individual project boxes */
+.project-2:hover {
+ background-color:#FEDE00;
+ padding: 1.25rem!important;
+}
+.project-3:hover {
+ background-color: #FEDE00;
+ padding: 1.25rem!important;
+}
+.project-4:hover {
+ background-color: #FEDE00;
+ padding: 1.25rem!important;
+}
+.project-5:hover {
+ background-color: #FEDE00;
+ padding: 1.25rem!important;
+}
+.project-6:hover {
+ background-color: #FEDE00;
+ padding: 1.25rem!important;
+}
+.project-7:hover {
+ background-color: #FEDE00;
+ padding: 1.25rem!important;
+ 
+}
+
+/*
+section-break{
+    margin: 3.125rem;  * add space between sections : an empty div is given this css rule to cause a gap of 31.25rem break from one part of the page and the other
+    height: 31.25rem;
+} 
+*/
+
+/* Wide column */
+.column-1 {      /* * THEY ARE NOW STYLING THE DIV THEY MADE TO CONTAIN THE TABLE    */
+     /* * 90% of viewport, so that the column will change size according to the width of the viewport */
+ height: auto;  /* *ALLOWS THE HEIGHT OF THE DIV TO ADJUST TO CONTAIN THE HEIGHT OF THE TABLE, i ALSO FEEL THAT FIT-CONTENT CAN DO THIS. */
+ padding-top:4.375rem;
+ padding-left: 0.938rem;
+ padding-right: 0.938rem;
+ padding-bottom:4.375rem;
+ margin:auto;
+ margin-bottom:3.125rem;
+ margin-top: 4.6875rem;
+ 
+
+ 
+}
+
+/* Table formatting */
+.table-style { 
+ width: 100% !important;;           /* *THEY USED 100% ON THE TABLE ITSELF TO FIT PERFECTLY TO THE SIZE OF THE DIV */
+ border-spacing: 0.625rem; /* *puts 24 pixels of space between the cells of The table */
+
+}
+
+
+
+td {
+    border-bottom: 0.25rem solid rgb(165, 164, 164) !important;
+    width: fit-content!important;
+    height: 5rem;
+    font-size: larger;
+    background-color: var(--div-bg)!important;
+    border-bottom-left-radius: 2%;
+    border-bottom-right-radius: 2%;
+    padding-left: 0.625rem;
+
+    border: 1.0.313rem solid hsl(202, 83%, 55%);
+}
+
+
+
+
+
+
+
+
+.center{
+   
+    justify-content: center;
+    gap: 1.25rem;   
+}
+
+.flex-i{
+    
+    width: 100%;
+    height: fit-content;
+    
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: auto;
+    
+
+
+}
+.animated{
+    margin: auto;
+    width: 12.5rem;
+    height: 12.5rem;
+    margin: 0.625rem;
+
+}
+
+
+
+
+
+
+.wrapper{
+    
+    flex-wrap: wrap;
+    justify-content: center; 
+    gap: 40px;
+    width: 90%!important;
+    margin: auto;
+     
+}
+.iflex{
+    display: flex;
+    width: 100%;
+    
+   
+}
+
+
+.column-2a { 
+ width: 37.5rem; 
+ height:auto;
+
+ flex-grow: 1;
+ flex-basis: 0;
+}
+
+
+
+.column-quote {
+ width: 95%;
+ height: 29.6875rem;
+ padding: 2.5rem;
+ padding-left:4.375rem;
+ padding-right: 4.375rem;
+ padding-bottom:6.25rem;
+ margin:auto;
+ margin-top: 1.875rem;
+ margin-bottom:7.5rem; /* *Note that the margin is set to auto , which horizontally centers the container in the middle 
+ of the page. In addition, the bottom margin is set to 200 pixels to give some space to the bottom of the page. */
+
+
+}
+
+
+ 
+.icon-style {
+ height: 5.625rem;
+ 
+}
+
+.icon-style:hover {
+ background-color:hsl(202, 83%, 55%);
+ padding:.3125rem; /* *PADDING ON HOVER RESIZES IT WHEN HOVERED */
+ border-radius: 0.625rem;
+}
+
+
+
+
+
+
+footer { border: 1.0.313rem solid hsl(202, 83%, 55%);
+  
+    border-radius: 0.313rem;
+  
+ margin-top: 3.125rem;
+ margin: auto;
+ width:99%;
+ height: 18.75rem;
+ background-color: #05448b; /*#D0DAEE;*/
+
+
+align-content: center;
+justify-items: center;
+}
+
+
+.footer-content-right{
+   
+    width: fit-content;
+    gap: 0.625rem;
+    display: flex;
+    
+    justify-content: center;
+    align-content: center;   
+}
+
+
+
+
+
+
+
+
+.floatcase{
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    margin-top: 3.75rem;
+    width: 90%!important;
+    height:fit-content;
+}
+
+
+.hideit{
+     width: 6.25rem!important;
+        height: 6.25rem!important;
+        border-radius: 50%!important;
+        
+}
+
+
+
